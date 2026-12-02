@@ -4,7 +4,7 @@ A Zero Trust communication prototype for IoT devices (ESP32, Raspberry Pi) runni
 
 ---
 
-## Scope & Status (Honest Summary)
+## Scope & Status 
 
 | Component | Status |
 |---|---|
@@ -181,7 +181,7 @@ Then build and upload `esp32_zerotrust.ino` with the Arduino IDE (Arduino-ESP32 
 
 ---
 
-## Test Scenarios (Live Demo Guide)
+## Test Scenarios 
 
 Open two terminals in the project root.
 
@@ -331,17 +331,3 @@ Test environment: Python 3.10+, OpenSSL 3.x, `cryptography` 50.x, TLS 1.3, Linux
 | `requirements.txt` | - | `cryptography>=41.0.0` |
 
 ---
-
-## References
-- NIST SP 800-207, *Zero Trust Architecture*
-- NIST SP 800-38D, *GCM and GMAC*
-- RFC 8446 (TLS 1.3), RFC 5246 (TLS 1.2), RFC 5280 (X.509)
-- ETSI EN 303 645, *Cyber Security for Consumer IoT*
-
-## Recommended `.gitignore`
-```
-certs/
-ca-private/
-esp32_client/secrets.h
-*.key
-```
